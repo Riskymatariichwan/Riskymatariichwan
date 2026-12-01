@@ -1,4 +1,4 @@
-## Hi there 👋
+## I Lost My Spark But I'm Still Here
 
 <!--
 **Riskymatariichwan/Riskymatariichwan** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -14,3 +14,9 @@ Here are some ideas to get you started:
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
 -->
+- 🌱 I’m currently learning Blender...
+- 🔭 I’m currently working on **Agung house**
+- 😄 Pronouns: He/Him
+- 💬 Ask me about anything ^^
+- ⚡ Fun fact: I like cat :3
+![risky](https://64.media.tumblr.com/tumblr_m8r83lRLOr1rnbh24o1_500.gifv)
